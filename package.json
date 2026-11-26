@@ -1,23 +1,26 @@
 {
   "name": "hellonode",
   "version": "1.0.0",
-  "description": "",
-  "main": "server.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
+  "description": "This is a simple application used in the [fly.io Getting Started](https://fly.io/docs/getting-started/node/)  documentation showing how to deploy a Node application using Flyctl's builtin Nodejs deployment option.",
+  "homepage": "https://github.com/fly-examples/hellonode#readme",
+  "bugs": {
+    "url": "https://github.com/fly-examples/hellonode/issues"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/fly-examples/hellonode.git"
   },
-  "author": "",
   "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/fly-examples/hellonode/issues"
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
   },
-  "homepage": "https://github.com/fly-examples/hellonode#readme",
   "dependencies": {
-    "express": "^4.17.1"
+    "express": "^4.22.3"
+  },
+  "devDependencies": {
+    "@flydotio/dockerfile": "^0.7.15"
   }
 }
